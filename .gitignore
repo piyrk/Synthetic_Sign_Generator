@@ -38,3 +38,10 @@ Thumbs.db
 .env
 *.log
 *.pot
+#
+# Allow small demo artifacts to be committed (placeholders for resume)
+!checkpoints/checkpoint_epoch_000.pth
+!checkpoints/best_model.pth
+!samples/*.svg
+!data/sample.csv
+!logs/train.log
