@@ -1,0 +1,40 @@
+# Model checkpoints and weights
+checkpoints/
+*.pth
+*.pt
+
+# Training data and outputs
+data/
+logs/
+samples/
+synthetic_signatures/
+figures/
+
+# Generated files
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+venv/
+env/
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+.env
+*.log
+*.pot
